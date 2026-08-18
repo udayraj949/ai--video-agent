@@ -1,0 +1,35 @@
+# Virtual environment
+AIVENV/
+venv/
+.venv/
+
+# Environment variables / secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated video/audio files
+downloads/
+*.webm
+*.mp4
+*.wav
+*.mp3
+
+# Generated transcripts and summaries
+transcripts/
+transcript/
+summaries/
+
+# Local vector database
+database/
+chroma_db/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
